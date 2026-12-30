@@ -32,7 +32,33 @@ Others are the latest version
 
 <img src="BOSSdata/results/asymmetric.png">
 
+## Correction to Table I and Figure 6
 
+We identified errors in the presentation of the qualitative examples, where three pairs of images were duplicated. We sincerely apologize for this oversight.
+
+- In **Table I** (p. 1942), the symmetric and asymmetric columns in the sailboat row show the same stego image (columns 2 and 5) and the same 1× difference map (columns 3 and 6).
+- In **Figure 6** (p. 1943), panel (b), labeled S-UNIWARD, repeats the cover image from panel (a).
+
+Table I and Figure 6 serve only as qualitative illustrations. We regenerated both comparisons at 0.5 bits per pixel using retrained DeepKeyStego models. The new examples support the original observation that the stego images shown closely resemble their corresponding cover images. 
+
+<details>
+<summary><strong>View the replacement images and their sources</strong></summary>
+
+### Table I
+
+![House and sailboat examples with separate symmetric and asymmetric stego images and their 1× and 5× difference maps](results/erratum/table-i.png)
+
+We used the house cover embedded in the published Table I and the sailboat from ImageNet (`ILSVRC2012_val_00015278.JPEG`). Both rows show the absolute difference between cover and stego images in each RGB channel at 1× and 5×.
+
+### Figure 6
+
+| (a) Cover | (b) S-UNIWARD simulation | (c) Asymmetric DeepKeyStego |
+| :---: | :---: | :---: |
+| ![BOSSbase cover image 9925](results/erratum/fig6-a-cover.png) | ![Simulated S-UNIWARD output](results/erratum/fig6-b-suniward.png) | ![Output of the retrained asymmetric encoder](results/erratum/fig6-c-asymmetric.png) |
+
+All three panels use image `9925.pgm` from BOSSbase 1.01. We used `conseal` to simulate S-UNIWARD embedding for panel (b).
+
+</details>
 
 # Citation
 If you find DeepKeyStego useful in your research, please consider to cite the papers:
