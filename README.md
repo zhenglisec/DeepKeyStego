@@ -48,15 +48,13 @@ Table I and Figure 6 serve only as qualitative illustrations. We regenerated bot
 
 ![House and sailboat examples with separate symmetric and asymmetric stego images and their 1× and 5× difference maps](results/erratum/table-i.png)
 
-We used the house cover embedded in the published Table I and the sailboat from ImageNet (`ILSVRC2012_val_00015278.JPEG`). Both rows show the absolute difference between cover and stego images in each RGB channel at 1× and 5×.
+Both rows show the absolute difference between cover and stego images in each RGB channel at 1× and 5×.
 
 ### Figure 6
 
 | (a) Cover | (b) S-UNIWARD simulation | (c) Asymmetric DeepKeyStego |
 | :---: | :---: | :---: |
 | ![BOSSbase cover image 9925](results/erratum/fig6-a-cover.png) | ![Simulated S-UNIWARD output](results/erratum/fig6-b-suniward.png) | ![Output of the retrained asymmetric encoder](results/erratum/fig6-c-asymmetric.png) |
-
-All three panels use image `9925.pgm` from BOSSbase 1.01. We used `conseal` to simulate S-UNIWARD embedding for panel (b).
 
 </details>
 
