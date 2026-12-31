@@ -34,10 +34,10 @@ Others are the latest version
 
 ## Correction to Table I and Figure 6
 
-We identified errors in the presentation of the qualitative examples, where three pairs of images were duplicated. We sincerely apologize for this oversight.
+We identified errors in the presentation of the qualitative examples：
 
 - In **Table I** (p. 1942), the symmetric and asymmetric columns in the sailboat row show the same stego image (columns 2 and 5) and the same 1× difference map (columns 3 and 6).
-- In **Figure 6** (p. 1943), panel (b), labeled S-UNIWARD, repeats the cover image from panel (a).
+- In **Figure 6** (p. 1943), panel (b), labeled S-UNIWARD, uses the cover image from panel (a).
 
 Table I and Figure 6 serve only as qualitative illustrations. We regenerated both comparisons at 0.5 bits per pixel using retrained DeepKeyStego models. The new examples support the original observation that the stego images shown closely resemble their corresponding cover images. 
 
